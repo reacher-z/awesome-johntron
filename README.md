@@ -18,6 +18,7 @@ Leaderboards, benchmarks, and datasets to help you pick a model or guide your ow
 | Berkeley Function-Calling Leaderboard | [Paper](https://gorilla.cs.berkeley.edu/blogs/8_berkeley_function_calling_leaderboard.html) | [Code](https://github.com/ShishirPatil/gorilla) | [Leaderboard](https://gorilla.cs.berkeley.edu/leaderboard.html) | Function calling |
 | DecodingTrust | [Paper](https://arxiv.org/abs//2306.11698) | [Code](https://github.com/AI-secure/DecodingTrust) | [Leaderboard](https://huggingface.co/spaces/AI-Secure/llm-trustworthy-leaderboard) | Safety |
 | SuperGLUE | [Paper](https://arxiv.org/abs/1905.00537) | [Code](https://jiant.info/) | [Leaderboard](https://super.gluebenchmark.com/leaderboard) | Language understanding |
+| ClawBench | [Paper](https://arxiv.org/abs/2604.08523) | [Code](https://github.com/reacher-z/ClawBench) | [Leaderboard](https://claw-bench.com) | Live-website browser agents (booking, ordering, applying) with HTTP-interception + LLM-judge scoring |
 
 Also, here's some tools worth mentioning:
 
